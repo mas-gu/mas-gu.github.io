@@ -8,20 +8,24 @@ ORCID: [0000-0002-2351-0455](https://orcid.org/0000-0002-2351-0455)
 
 ## Research interests
 
-I study nucleotide-driven molecular machines using NMR spectroscopy, combining experimental structural biology with computational tool development. My research focuses on **Hsp70 chaperones**, which maintain cellular proteostasis. I pioneered **in-cyclo NMR**, a methodology that simultaneously captures enzymatic kinetics and structural transitions throughout functional cycles. 
+I resolve how molecular chaperones, small GTPases, and biomolecular condensates operate in real time — pairing atomic-resolution NMR with quantitative cell biology and *de novo* protein design. My research explores how **Hsp70 chaperones** and **biomolecular condensates** maintain cellular proteostasis, and how **RAS and other small GTPases** regulate cellular signalling. Combining **in-cyclo NMR** — capturing enzymatic kinetics and structural transitions simultaneously across functional cycles — with quantitative microscopy and cell biology, I investigate how liquid-liquid phase separation organises multichaperone folding compartments in the endoplasmic reticulum and how nucleotide-driven cycles govern chaperone and GTPase switches.
 
 ### Current focus
 
-* **RAS GTPases** — Systematic kinetic-structural characterisation of oncogenic variants
-* **Molecular chaperones** — Eukaryotic Hsp70 functional cycles and co-chaperone regulation
+* **Molecular chaperones** — Eukaryotic Hsp70 functional cycles and phosphorylation-dependent co-chaperone regulation
 * **Chaperone condensates** — Liquid-liquid phase separation in stress responses
 * **Binder design** — Computational design and experimental validation of protein binders
+* **Small GTPases** — Systematic kinetic-structural characterisation of RAS and related small GTPase variants in disease
 
-My future programme will combine high-throughput NMR, cryo-EM and cell-based assays to systematically characterise molecular machines and their roles in disease.
+My future programme will integrate high-throughput NMR, cryo-EM and cell-based assays to systematically characterise molecular machines and phase-separated assemblies in disease.
 
 ---
 
 ## Selected publications
+
+**A conserved tyrosine motif encodes a structural vulnerability controlling stability and activity across J-domain proteins**  
+Kalidindi N\*, Leder A\*, Mas G\*, Rebeaud ME, Omkar S, Uthishtran S, Arumugam S, Truman AW, De Los Rios P, Hiller S, Nillegoda NB. *Communications Biology* (2026)  
+[DOI: 10.1038/s42003-026-10947-w](https://doi.org/10.1038/s42003-026-10947-w)
 
 **A multichaperone condensate enhances protein folding in the endoplasmic reticulum**  
 Leder A, Mas G\*, Szentgyörgyi V, Jakob RP, Maier T, Spang A, Hiller S\*. *Nature Cell Biology* (2025)  
@@ -48,16 +52,16 @@ Müntener T, Abramson D, Stern E, Hertel I, Jankevicius G, Mas G, Folkers GE, Wi
 ## Software
 
 * **lunaNMR** — Large-scale NMR peak quantification with kinetic and dynamic fitting  
-  [GitHub](https://github.com/mas-gu/lunaNMR)
+  [Website](https://mas-gu.github.io/lunaNMR/) · [GitHub](https://github.com/mas-gu/lunaNMR)
 
-* **binderflow** — Multi-algorithm computational pipeline for de novo binder design  
-  [GitHub](https://github.com/mas-gu/binderflow)
+* **ProteaFlow** — Multi-algorithm computational pipeline for de novo binder design  
+  [Website](https://mas-gu.github.io/binderflow/) · [GitHub](https://github.com/mas-gu/binderflow)
 
 * **nmrflow** — Interactive NMR spectrum viewer with phase correction and NMRPipe integration  
   [GitHub](https://github.com/mas-gu/nmrflow)
 
-* **llps** — Automated liquid-liquid phase separation microscopy analysis  
-  [GitHub](https://github.com/mas-gu/llps_pdia6)
+* **demiXs** — Automated liquid-liquid phase separation microscopy and condensate quantification  
+  [GitHub](https://github.com/mas-gu/demiXs)
 
 ---
 
